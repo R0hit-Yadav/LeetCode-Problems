@@ -18,12 +18,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [3700-number-of-zigzag-arrays-ii](https://github.com/R0hit-Yadav/LeetCode-Problems/tree/master/3700-number-of-zigzag-arrays-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/R0hit-Yadav/LeetCode-Problems/tree/master/3875-construct-uniform-parity-array-i) |
+| [3876-construct-uniform-parity-array-ii](https://github.com/R0hit-Yadav/LeetCode-Problems/tree/master/3876-construct-uniform-parity-array-ii) |
 ## Array
 |  |
 | ------- |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/R0hit-Yadav/LeetCode-Problems/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/R0hit-Yadav/LeetCode-Problems/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3875-construct-uniform-parity-array-i](https://github.com/R0hit-Yadav/LeetCode-Problems/tree/master/3875-construct-uniform-parity-array-i) |
+| [3876-construct-uniform-parity-array-ii](https://github.com/R0hit-Yadav/LeetCode-Problems/tree/master/3876-construct-uniform-parity-array-ii) |
 ## Hash Table
 |  |
 | ------- |

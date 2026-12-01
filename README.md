@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/R0hit-Yadav/LeetCode-Problems/tree/master/1201-ugly-number-iii) |
 | [3700-number-of-zigzag-arrays-ii](https://github.com/R0hit-Yadav/LeetCode-Problems/tree/master/3700-number-of-zigzag-arrays-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/R0hit-Yadav/LeetCode-Problems/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/R0hit-Yadav/LeetCode-Problems/tree/master/3876-construct-uniform-parity-array-ii) |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/R0hit-Yadav/LeetCode-Problems/tree/master/1201-ugly-number-iii) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/R0hit-Yadav/LeetCode-Problems/tree/master/2812-find-the-safest-path-in-a-grid) |
 ## Breadth-First Search
 |  |
@@ -66,4 +68,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/R0hit-Yadav/LeetCode-Problems/tree/master/2812-find-the-safest-path-in-a-grid) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/R0hit-Yadav/LeetCode-Problems/tree/master/1201-ugly-number-iii) |
+## Number Theory
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/R0hit-Yadav/LeetCode-Problems/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/R0hit-Yadav/LeetCode-Problems/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/R0hit-Yadav/LeetCode-Problems/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/R0hit-Yadav/LeetCode-Problems/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/R0hit-Yadav/LeetCode-Problems/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
